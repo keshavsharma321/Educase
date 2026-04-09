@@ -7,7 +7,7 @@ A clean and responsive **Login / Sign Up + User Profile** web app built with Rea
 
 ## 🌐 Live Demo
 
-👉 **[https://your-vercel-link.vercel.app](https://your-vercel-link.vercel.app)**
+👉 **[https://assignment-01-ashen.vercel.app/](https://assignment-01-ashen.vercel.app/)**
 
 ---
 
